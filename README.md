@@ -96,26 +96,21 @@
 | Sponsors | `0` |
 | Stargazers | `4` |
 | Forkers | `1` |
-| Watchers | `3` |
+| Watchers | `6` |
 | Views (14d) | `0` |
 | Commits (7d) | `0` |
 
 </td>
 <td width="60%" valign="top" align="center">
 
-### 5 Languages
+### 0 Languages
 
 **Most used languages**
 
-<sub>estimation from 306mb of code in 1242 edited files across 437 commits</sub>
+<sub>estimation from 306mb of code in 2064 edited files across 969 commits</sub>
 
 | Language | Lines | Share | Distribution |
 |---|---:|---:|---|
-| **JavaScript** | 13.64k lines | 28.23% | `█████░░░░░░░░░░░░░` |
-| **CSS** | 5.82k lines | 12.04% | `██░░░░░░░░░░░░░░░░` |
-| **Vue** | 5.59k lines | 11.56% | `██░░░░░░░░░░░░░░░░` |
-| **C** | 5.42k lines | 11.22% | `██░░░░░░░░░░░░░░░░` |
-| **PHP** | 4.30k lines | 8.90% | `██░░░░░░░░░░░░░░░░` |
 
 </td>
 </tr>
