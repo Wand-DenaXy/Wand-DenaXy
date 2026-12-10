@@ -96,7 +96,7 @@
 | Sponsors | `0` |
 | Stargazers | `4` |
 | Forkers | `1` |
-| Watchers | `2` |
+| Watchers | `8` |
 | Views (14d) | `0` |
 | Commits (7d) | `0` |
 
@@ -107,7 +107,7 @@
 
 **Most used languages**
 
-<sub>estimation from 306mb of code in 335 edited files across 156 commits</sub>
+<sub>estimation from 306mb of code in 2254 edited files across 976 commits</sub>
 
 | Language | Lines | Share | Distribution |
 |---|---:|---:|---|
