@@ -103,14 +103,18 @@
 </td>
 <td width="60%" valign="top" align="center">
 
-### 0 Languages
+### 4 Languages
 
 **Most used languages**
 
-<sub>estimation from 306mb of code in 1242 edited files across 437 commits</sub>
+<sub>estimation from 306mb of code in 1199 edited files across 428 commits</sub>
 
 | Language | Lines | Share | Distribution |
 |---|---:|---:|---|
+| **PHP** | 2.11k lines | 59.33% | `███████████░░░░░░░` |
+| **CSS** | 873 lines | 24.53% | `████░░░░░░░░░░░░░░` |
+| **HTML** | 405 lines | 11.37% | `██░░░░░░░░░░░░░░░░` |
+| **Hack** | 170 lines | 4.77% | `█░░░░░░░░░░░░░░░░░` |
 
 </td>
 </tr>
